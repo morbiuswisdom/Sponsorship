@@ -1,0 +1,130 @@
+#carousel-advertising {
+    border: 2px solid #132a38;
+    border-radius: 2rem;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.space-between {
+    display: flex;
+    justify-content: space-between;
+}
+
+#carousel-advertising>div,
+#case-webinar>div {
+    margin-top: 2rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin: 0;
+    margin-bottom: 1rem;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+span{
+    font-size: 1rem;
+}
+
+p, ul li {
+    font-size: 1.5rem;
+    margin: 0;
+    margin-top: 1rem;
+}
+
+.bg-blue-50{
+    color: #132a38;
+    background-color: #f0f9ff;
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+
+svg{
+    color: #132a38;
+}
+
+#carousel-advertising>div>p,
+#case-webinar>div>p {
+    margin-left: 1.8rem;
+}
+
+.performance-stats{
+    display: flex;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.yellow-bg{
+    background-color: #fabc05;
+    padding: 2rem;
+    font-weight: 700;
+    border-radius: 2rem;
+}
+
+.yellow-bg p:nth-of-type(1){
+    font-weight: 400;
+}
+
+.yellow-bg p:nth-of-type(2){
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.performance-stats p{
+    margin: 0;
+}
+
+/* Use Case Webinar CSS STyles */
+
+#case-webinar {
+    background-color: #132a38;
+    color: #ffffff;
+    border-radius: 2rem;
+    padding: 2rem;
+}
+
+.offer-badge{
+    padding: 0.5rem 1rem;
+    color: #000000;
+    background-color: #fabc05;
+    font-weight: 700;
+    border-radius: 2rem;
+}
+
+#case-webinar svg{
+    color: #ffffff;
+}
+
+.bg-blue-800, .light-blue-bd{
+    background-color: #ffffff;
+    color: #132a38 !important;
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+
+@media  screen and (max-width:500px) {
+    .performance-stats{
+        flex-direction: column;
+    }
+
+    .hide-mobile{
+        display: none;
+    }
+}
+
+
+
+
